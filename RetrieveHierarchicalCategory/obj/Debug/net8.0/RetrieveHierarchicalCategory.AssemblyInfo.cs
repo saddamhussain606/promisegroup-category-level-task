@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RetrieveHierarchicalCategory")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+105877ab7a11ce80f572d3616332ae3f5be9a212")]
 [assembly: System.Reflection.AssemblyProductAttribute("RetrieveHierarchicalCategory")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RetrieveHierarchicalCategory")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -61,3 +61,4 @@ D:\Test Preparation\RetrieveHierarchicalCategory\RetrieveHierarchicalCategory\ob
 D:\Test Preparation\RetrieveHierarchicalCategory\RetrieveHierarchicalCategory\obj\Debug\net8.0\RetrieveHierarchicalCategory.pdb
 D:\Test Preparation\RetrieveHierarchicalCategory\RetrieveHierarchicalCategory\obj\Debug\net8.0\RetrieveHierarchicalCategory.genruntimeconfig.cache
 D:\Test Preparation\RetrieveHierarchicalCategory\RetrieveHierarchicalCategory\obj\Debug\net8.0\ref\RetrieveHierarchicalCategory.dll
+D:\Test Preparation\RetrieveHierarchicalCategory\RetrieveHierarchicalCategory\obj\Debug\net8.0\RetrieveHierarchicalCategory.sourcelink.json
